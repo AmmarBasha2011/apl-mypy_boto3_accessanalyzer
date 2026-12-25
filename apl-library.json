@@ -1,0 +1,20 @@
+{
+  "name": "mypy_boto3_accessanalyzer",
+  "package": "mypy-boto3-accessanalyzer",
+  "version": "1.0.0",
+  "title": "مكتبة mypy_boto3_accessanalyzer للغة APL",
+  "description": "مكتبة mypy_boto3_accessanalyzer للغة APL. كلمات عربية للغة APL تلف حزمة mypy_boto3_accessanalyzer.",
+  "entry": "mypy_boto3_accessanalyzer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mypy-boto3-accessanalyzer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mypy_boto3_accessanalyzer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mypy_boto3_accessanalyzer"
+}
